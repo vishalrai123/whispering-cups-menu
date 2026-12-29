@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whispering Cups — In-House Cafe Menu</title>
+  <meta name="description" content="Sip Slow. Feel the Vintage Glow. Explore Whispering Cups' complete in-house menu of Darjeeling teas, specialty coffees, stone-baked pizzas, old Calcutta bhetki fry, burgers, pasta, and decadent desserts in Kasba, Kolkata.">
+  <meta property="og:title" content="Whispering Cups — In-House Cafe Menu">
+  <meta property="og:description" content="Sip Slow. Feel the Vintage Glow. Explore 62 handcrafted dishes & pours at Whispering Cups, Kasba, Kolkata.">
+  <meta property="og:image" content="./assets/whispering-cups-logo.png">
+  <meta name="theme-color" content="#1e3524">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#menu-dashboard">Skip to menu</a>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
+      <a class="topbar-brand" href="#top" aria-label="Whispering Cups home">
+        <img class="topbar-logo" src="./assets/whispering-cups-logo.png" alt="Whispering Cups emblem" width="40" height="40">
+        <span class="topbar-name">Whispering Cups</span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Quick links">
+        <a class="nav-link" href="#rituals">House Rituals</a>
+        <a class="nav-link" href="#menu-dashboard">Full Menu</a>
+        <button type="button" class="tray-trigger" id="tray-trigger" aria-haspopup="dialog" aria-controls="tray-drawer">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 11h16a1 1 0 0 1 1 1v1a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6v-1a1 1 0 0 1 1-1Z"></path>
+            <path d="M8 7c0-1.5 1-2 1-3"></path>
+            <path d="M12 7c0-1.5 1-2 1-3"></path>
+            <path d="M16 7c0-1.5 1-2 1-3"></path>
+          </svg>
+          <span>Table Tray</span>
+          <span class="tray-badge" id="tray-count" hidden>0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Band -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-steam" aria-hidden="true">
+        <svg class="steam-svg" viewBox="0 0 600 420" fill="none" preserveAspectRatio="xMidYMid slice">
+          <path class="wisp wisp-1" d="M120 410 C 90 320, 165 260, 130 165 C 100 85, 160 40, 145 -20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path class="wisp wisp-2" d="M300 420 C 340 315, 255 245, 305 150 C 345 75, 285 35, 305 -20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          <path class="wisp wisp-3" d="M475 410 C 445 330, 520 250, 480 155 C 450 85, 505 35, 490 -20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <circle class="bean-ring" cx="300" cy="210" r="190" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 10"/>
+        </svg>
+      </div>
+
+      <div class="wrap hero-grid">
+        <div class="hero-emblem-col enter enter-1">
+          <div class="emblem-halo">
+            <img
+              class="hero-logo"
+              src="./assets/whispering-cups-logo.png"
+              alt="Whispering Cups — two facing steaming cups emblem"
+              width="240"
+              height="240"
+            >
+          </div>
+          <p class="hero-location">
+            <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"></path>
+              <circle cx="12" cy="9.5" r="2.4"></circle>
+            </svg>
+            27H Bosepukur Road, Kasba, Kolkata 700042
+          </p>
+        </div>
+
+        <div class="hero-copy-col">
+          <h1 id="hero-title" class="hero-title enter enter-2">Whispering Cups<br><em>In-House Menu</em></h1>
+          <p class="hero-tagline enter enter-3">Sip Slow. Feel the Vintage Glow.</p>
+          <p class="hero-lead enter enter-3">
+            From mist-kissed Darjeeling first flush and brisk Kolkata cutting chai to stone-baked nine-inch pies, crisp river bhetki fry, and espresso-drenched tiramisu—every plate is crafted for unhurried conversation.
+          </p>
+
+          <div class="hero-actions enter enter-4">
+            <a href="#menu-dashboard" class="btn btn-gold">
+              Explore the Menu
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 5v14M6 13l6 6 6-6"></path>
+              </svg>
+            </a>
+            <a href="#rituals" class="btn btn-ghost-light">House Rituals</a>
+          </div>
+
+          <dl class="hero-stats enter enter-5" aria-label="Menu overview">
+            <div class="stat">
+              <dt>Handcrafted Items</dt>
+              <dd id="stat-total">62</dd>
+            </div>
+            <div class="stat">
+              <dt>Curated Chapters</dt>
+              <dd id="stat-categories">10</dd>
+            </div>
+            <div class="stat">
+              <dt>Signature Highlights</dt>
+              <dd id="stat-featured">12</dd>
+            </div>
+            <div class="stat">
+              <dt>Price Range</dt>
+              <dd id="stat-range">₹45–₹575</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- House Rituals Spotlight -->
+    <section class="rituals-section" id="rituals" aria-labelledby="rituals-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="rituals-heading" class="section-title">House Rituals &amp; Pairings</h2>
+            <p class="section-subtitle">Three beloved table combinations drawn from our Kasba kitchen and tea bar.</p>
+          </div>
+          <div class="ornament" aria-hidden="true">
+            <span class="ornament-line"></span>
+            <span class="ornament-diamond"></span>
+            <span class="ornament-line"></span>
+          </div>
+        </div>
+
+        <div class="rituals-grid" id="rituals-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Dashboard -->
+    <section class="dashboard-section" id="menu-dashboard" aria-labelledby="dashboard-heading">
+      <div class="wrap">
+        <div class="section-head dashboard-head">
+          <div>
+            <h2 id="dashboard-heading" class="section-title">Explore the Menu</h2>
+            <p class="section-subtitle">Filter by mood, dietary preference, or aroma—then tap any dish for tasting notes and pairings.</p>
+          </div>
+          <div class="results-meta" aria-live="polite" id="results-summary">Showing 62 of 62 items</div>
+        </div>
+      </div>
+
+      <!-- Sticky Dashboard Control Bar -->
+      <div class="controls-bar" id="controls-bar">
+        <div class="wrap controls-inner">
+          <div class="search-wrap">
+            <svg class="search-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-3.5-3.5"></path>
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search dishes, spices, notes (e.g. bhetki, pistachio, chai)…"
+              aria-label="Search menu items"
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="controls-group">
+            <div class="diet-pills" role="group" aria-label="Filter by dietary preference">
+              <button type="button" class="diet-pill is-active" data-diet="all" aria-pressed="true">All</button>
+              <button type="button" class="diet-pill" data-diet="veg" aria-pressed="false">
+                <span class="dot dot-veg" aria-hidden="true"></span>Veg
+              </button>
+              <button type="button" class="diet-pill" data-diet="nonveg" aria-pressed="false">
+                <span class="dot dot-nonveg" aria-hidden="true"></span>Non-Veg
+              </button>
+              <button type="button" class="diet-pill" data-diet="drinks" aria-pressed="false">Pours &amp; Sweets</button>
+            </div>
+
+            <div class="right-controls">
+              <label class="sr-only" for="sort-select">Sort menu</label>
+              <select id="sort-select" class="sort-select" aria-label="Sort menu">
+                <option value="curated">Curated Order</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name">Name: A to Z</option>
+              </select>
+
+              <div class="view-toggle" role="group" aria-label="Menu view mode">
+                <button type="button" class="view-btn is-active" data-view="cards" aria-pressed="true" aria-label="Editorial cards view" title="Cards view">
+                  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  </svg>
+                </button>
+                <button type="button" class="view-btn" data-view="ledger" aria-pressed="false" aria-label="Classic ledger list view" title="Ledger list view">
+                  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 6h16M4 12h16M4 18h16"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category Chapter Rail -->
+        <div class="wrap category-rail-wrap">
+          <div class="category-rail" role="tablist" aria-label="Menu chapters" id="category-rail">
+            <span class="cat-indicator" id="cat-indicator" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Menu Content Canvas -->
+      <div class="wrap menu-canvas" id="menu-canvas"></div>
+
+      <!-- Empty Search State -->
+      <div class="wrap empty-state" id="empty-state" hidden>
+        <p class="empty-title">No dishes match your current filter</p>
+        <p class="empty-copy">Try another spice, ingredient, or reset filters to browse all 62 handcrafted creations.</p>
+        <button type="button" class="btn btn-forest" id="reset-filters-btn">Show Full Menu</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="./assets/whispering-cups-logo.png" alt="Whispering Cups logo" width="64" height="64">
+        <div>
+          <p class="footer-name">Whispering Cups</p>
+          <p class="footer-tagline">Sip Slow. Feel the Vintage Glow.</p>
+        </div>
+      </div>
+
+      <div class="footer-details">
+        <p class="footer-address">27H Bosepukur Road, Kasba, Kolkata 700042</p>
+        <p class="footer-note">All prices in Indian Rupees (₹). Packaged Mineral Water billed at MRP. Taxes as applicable.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile/Desktop Table Tray Pill -->
+  <button type="button" class="floating-tray" id="floating-tray" hidden aria-haspopup="dialog" aria-controls="tray-drawer">
+    <span class="floating-tray-count" id="floating-count">0 items</span>
+    <span class="floating-tray-sep" aria-hidden="true">·</span>
+    <span class="floating-tray-total" id="floating-total">₹0</span>
+    <span class="floating-tray-cta">View Tray</span>
+  </button>
+
+  <!-- Dish Tasting Modal -->
+  <div class="modal-backdrop" id="dish-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel" role="document">
+      <button type="button" class="icon-close" id="modal-close" aria-label="Close tasting card">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-meta" id="modal-meta"></div>
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-portion" id="modal-portion" hidden></p>
+      <p class="modal-desc" id="modal-desc"></p>
+
+      <div class="modal-notes" id="modal-notes"></div>
+
+      <div class="modal-pairing" id="modal-pairing">
+        <span class="pairing-label">Suggested Table Pairing</span>
+        <span class="pairing-value" id="modal-pairing-value"></span>
+      </div>
+
+      <div class="modal-variants" id="modal-variants" hidden></div>
+
+      <div class="modal-footer">
+        <div class="modal-price" id="modal-price"></div>
+        <button type="button" class="btn btn-forest" id="modal-add-btn">Add to Table Tray</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table Selection Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="tray-drawer" role="dialog" aria-modal="true" aria-labelledby="tray-title" hidden>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <h3 id="tray-title" class="drawer-title">Your Table Tray</h3>
+          <p class="drawer-subtitle">Shortlist dishes to share with your barista or server.</p>
+        </div>
+        <button type="button" class="icon-close" id="tray-close" aria-label="Close table tray">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="drawer-body" id="tray-body"></div>
+
+      <div class="drawer-foot">
+        <div class="tray-summary">
+          <span>Estimated Subtotal</span>
+          <strong id="tray-subtotal">₹0</strong>
+        </div>
+        <p class="tray-disclaimer">Prices in INR (₹). MRP items and taxes calculated at the counter.</p>
+        <div class="drawer-actions">
+          <button type="button" class="btn btn-forest" id="copy-tray-btn">Copy Order Summary</button>
+          <button type="button" class="btn btn-outline" id="clear-tray-btn">Clear</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
