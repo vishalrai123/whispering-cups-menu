@@ -53,6 +53,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -62,7 +63,17 @@ body {
   background: var(--parchment);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+main {
+  overflow-x: clip;
+}
+
+#rituals,
+#menu-dashboard,
+.chapter {
+  scroll-margin-top: 196px;
 }
 
 ::selection {
@@ -160,6 +171,7 @@ body {
   font-size: 1.25rem;
   font-weight: 600;
   letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 
 .topbar-nav {
@@ -213,6 +225,8 @@ body {
   font-size: 0.9rem;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
+  flex: none;
   transition: background-color 200ms ease, transform 140ms ease, border-color 200ms ease;
 }
 
@@ -670,6 +684,8 @@ body {
   position: sticky;
   top: 68px;
   z-index: 40;
+  width: 100%;
+  max-width: 100%;
   background: rgba(247, 241, 227, 0.96);
   backdrop-filter: blur(10px);
   border-top: 1px solid var(--line);
@@ -824,7 +840,9 @@ body {
 /* Category Chapter Rail */
 .category-rail-wrap {
   margin-top: 12px;
+  max-width: 100%;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   scrollbar-width: none;
 }
 
@@ -1290,6 +1308,8 @@ body {
   font: inherit;
   font-size: 0.94rem;
   font-weight: 600;
+  white-space: nowrap;
+  max-width: calc(100vw - 28px);
   box-shadow: 0 18px 36px -10px rgba(0, 0, 0, 0.45);
   cursor: pointer;
   animation: popIn 240ms var(--ease-out);
@@ -1690,8 +1710,23 @@ body {
 }
 
 @media (max-width: 680px) {
+  .topbar-name {
+    font-size: 1.08rem;
+  }
+
+  .tray-trigger {
+    padding: 0 12px;
+    font-size: 0.84rem;
+  }
+
   .nav-link {
     display: none;
+  }
+
+  .floating-tray {
+    padding: 0 16px;
+    font-size: 0.86rem;
+    gap: 8px;
   }
 
   .hero-stats {
@@ -1704,7 +1739,7 @@ body {
   }
 
   .controls-bar {
-    top: 64px;
+    top: 68px;
   }
 
   .ledger-row {
